@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MaMaison — Informations légales</title>
+  <style>
+    :root {
+      --brand: #129E64; --brand-dark: #0E7A4E; --ink: #1A1A1A;
+      --muted: #5B6B63; --bg: #FBFAF8; --card: #FFFFFF; --border: #E6E3DE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; padding: 56px 22px 80px; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; }
+    .logo {
+      width: 56px; height: 56px; border-radius: 15px; background: var(--brand); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 800;
+    }
+    h1 { font-size: 27px; margin: 0; }
+    .sub { color: var(--muted); margin: 2px 0 0; font-size: 15px; }
+    a.link {
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px 20px; margin-bottom: 12px; text-decoration: none; color: var(--ink); font-weight: 700;
+    }
+    a.link span.arrow { color: var(--brand); font-size: 20px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+    footer a { color: var(--brand-dark); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">M</div>
+      <div>
+        <h1>MaMaison</h1>
+        <p class="sub">Informations légales</p>
+      </div>
+    </header>
+
+    <a class="link" href="privacy.html">
+      Politique de confidentialité <span class="arrow">&rarr;</span>
+    </a>
+    <a class="link" href="account-deletion.html">
+      Suppression de compte <span class="arrow">&rarr;</span>
+    </a>
+
+    <footer>
+      Contact&nbsp;: <a href="mailto:riizzo13@gmail.com">riizzo13@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>

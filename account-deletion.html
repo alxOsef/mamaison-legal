@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MaMaison — Suppression de compte</title>
+  <style>
+    :root {
+      --brand: #129E64;
+      --brand-dark: #0E7A4E;
+      --ink: #1A1A1A;
+      --muted: #5B6B63;
+      --bg: #FBFAF8;
+      --card: #FFFFFF;
+      --border: #E6E3DE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 40px 22px 80px; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; }
+    .logo {
+      width: 52px; height: 52px; border-radius: 14px;
+      background: var(--brand); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px; font-weight: 800;
+    }
+    h1 { font-size: 26px; margin: 0; }
+    .sub { color: var(--muted); margin: 2px 0 0; font-size: 15px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px; margin-bottom: 20px;
+    }
+    h2 { font-size: 18px; margin: 0 0 12px; }
+    ol, ul { margin: 0; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .email { color: var(--brand-dark); font-weight: 700; text-decoration: none; }
+    .badge {
+      display: inline-block; background: #E7F5EE; color: var(--brand-dark);
+      padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 700;
+    }
+    .muted { color: var(--muted); font-size: 14px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+    td { padding: 8px 0; border-bottom: 1px solid var(--border); vertical-align: top; font-size: 15px; }
+    td:first-child { font-weight: 700; width: 42%; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">M</div>
+      <div>
+        <h1>MaMaison</h1>
+        <p class="sub">Suppression de compte et de données</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <p>Cette page explique comment supprimer votre compte de l'application
+      <strong>MaMaison</strong> (éditée par Alexandre Rizzo) ainsi que les données associées.</p>
+    </div>
+
+    <div class="card">
+      <h2>Option 1 — Depuis l'application <span class="badge">Recommandé</span></h2>
+      <ol>
+        <li>Ouvrez l'application <strong>MaMaison</strong>.</li>
+        <li>Allez dans l'onglet <strong>Profil</strong>.</li>
+        <li>En bas de l'écran, appuyez sur <strong>« Supprimer mon compte »</strong>.</li>
+        <li>Confirmez la suppression.</li>
+      </ol>
+      <p class="muted">Si l'application vous demande de vous reconnecter, déconnectez-vous,
+      reconnectez-vous, puis relancez la suppression (mesure de sécurité).</p>
+    </div>
+
+    <div class="card">
+      <h2>Option 2 — Par e-mail</h2>
+      <p>Envoyez une demande de suppression à&nbsp;:
+      <a class="email" href="mailto:riizzo13@gmail.com?subject=Suppression%20de%20compte%20MaMaison">riizzo13@gmail.com</a></p>
+      <p class="muted">Indiquez l'adresse e-mail associée à votre compte. La demande est traitée
+      sous 30 jours maximum.</p>
+    </div>
+
+    <div class="card">
+      <h2>Données concernées</h2>
+      <table>
+        <tr><td>Supprimées définitivement</td><td>Compte (authentification), profil personnel (nom, e-mail, avatar), appartenance au foyer.</td></tr>
+        <tr><td>Conservées</td><td>Les données partagées du foyer (tâches, courses, agenda…) restent disponibles pour les autres membres du foyer, conformément à l'usage collaboratif de l'application.</td></tr>
+        <tr><td>Délai de conservation</td><td>Aucune donnée personnelle n'est conservée après la suppression, hors obligations légales éventuelles.</td></tr>
+      </table>
+    </div>
+
+    <footer>
+      MaMaison — Application de gestion du foyer familial<br />
+      Contact&nbsp;: <a class="email" href="mailto:riizzo13@gmail.com">riizzo13@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
